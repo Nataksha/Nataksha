@@ -95,6 +95,36 @@ An interactive cricket-themed frontend project.
 
 ---
 
+
+---
+
+## 🧩 LeetCode Statistics
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Nataksha/">
+  <img src="https://leetcard.jacoblin.cool/Nataksha?theme=dark&font=Baloo&ext=heatmap" alt="Nataksha's LeetCode Stats" />
+</a>
+
+<br/>
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Nataksha/)
+
+</div>
+
+---
+
+## 🏆 Coding Profiles
+
+<div align="center">
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Nataksha/)
+
+[![GeeksForGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](YOUR_GFG_PROFILE_URL)
+
+</div>
+
+
 ## 📊 GitHub Statistics
 
 <div align="center">
