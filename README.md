@@ -10,13 +10,13 @@ Building real-world applications and continuously growing as a Software Engineer
 <br/>
 
 <a href="https://github.com/Nataksha">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/nataksha-paty-al-09b040316/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://leetcode.com/u/Nataksha/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
 
 </div>
@@ -59,7 +59,7 @@ Building real-world applications and continuously growing as a Software Engineer
 
 ### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
 
 </div>
 
@@ -68,55 +68,60 @@ Building real-world applications and continuously growing as a Software Engineer
 ## 🚀 Featured Projects
 
 ### 1. ReactForge
-React-based project focused on reusable UI components and frontend development.
+
+A React-based project focused on frontend development and reusable UI components.
 
 **Tech Stack:** React.js, JavaScript
 
-🔗 [View Repository](YOUR_REACTFORGE_GITHUB_LINK)
+🔗 [View Repository](https://github.com/Nataksha/reactForge)
 
 ---
 
 ### 2. KisanEdge
-Agriculture-focused web development project.
+
+An agriculture-related web development project.
 
 **Tech Stack:** JavaScript
 
-🔗 [View Repository](YOUR_KISANEDGE_GITHUB_LINK)
+🔗 [View Repository](https://github.com/Nataksha/KisanEdge)
 
 ---
 
 ### 3. AI Career Mentor
-AI-powered career guidance application designed to help users explore career opportunities and receive personalized career suggestions.
+
+An AI-powered career guidance application that helps users explore career paths and receive career suggestions.
 
 **Tech Stack:** MERN Stack, Gemini API
 
-🔗 [View Repository](YOUR_AI_CAREER_MENTOR_GITHUB_LINK)
+🔗 [View Repository](https://github.com/Nataksha/ai-career-mentor)
 
 ---
 
 ### 4. Doctor Appointment
-Web application related to doctor appointment management.
+
+A web development project related to doctor appointment management.
 
 **Tech Stack:** JavaScript
 
-🔗 [View Repository](YOUR_DOCTOR_APPOINTMENT_GITHUB_LINK)
+🔗 [View Repository](https://github.com/Nataksha/doctor-appointment)
 
 ---
 
 ### 5. Cricket Game
-Interactive cricket-themed frontend application.
+
+An interactive cricket-themed frontend application.
 
 **Tech Stack:** HTML, CSS, JavaScript
 
-🔗 [View Repository](YOUR_CRICKET_GAME_GITHUB_LINK)
+🔗 [View Repository](https://github.com/Nataksha/cricket-game)
 
-
+---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nataksha&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nataksha&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nataksha&layout=compact&theme=tokyonight&hide_border=true" />
 
@@ -134,7 +139,7 @@ Interactive cricket-themed frontend application.
 
 <a href="https://leetcode.com/u/Nataksha/">
 
-<img src="https://leetcard.jacoblin.cool/Nataksha?theme=dark&font=Inter&ext=heatmap&border=0" width="90%" alt="LeetCode Statistics" />
+<img src="https://leetcard.jacoblin.cool/Nataksha?theme=dark&font=Inter&ext=heatmap&border=0" width="95%" alt="LeetCode Statistics" />
 
 </a>
 
@@ -148,21 +153,11 @@ Interactive cricket-themed frontend application.
 
 ---
 
-## 🏆 Coding Profiles
+## 📈 Contribution Activity
 
 <div align="center">
 
-<a href="https://leetcode.com/u/Nataksha/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-
-<a href="https://www.geeksforgeeks.org/user/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
-</a>
-
-<a href="https://github.com/Nataksha">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nataksha&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
 
 </div>
 
