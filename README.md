@@ -67,42 +67,50 @@ Building real-world applications and continuously growing as a Software Engineer
 
 ## 🚀 Featured Projects
 
-### 1. AI Career Mentor
-AI-powered career guidance application that helps users explore career paths and receive personalized career suggestions.
-
-**Tech Stack:** MERN Stack, Gemini API
-
-🔗 [View Repository](https://github.com/Nataksha/ai-career-mentor)
-
-### 2. ReactForge
-React-based project focused on frontend development and reusable UI components.
+### 1. ReactForge
+React-based project focused on reusable UI components and frontend development.
 
 **Tech Stack:** React.js, JavaScript
 
-🔗 [View Repository](https://github.com/Nataksha/reactForge)
+🔗 [View Repository](YOUR_REACTFORGE_GITHUB_LINK)
 
-### 3. Doctor Appointment
-A web development project related to doctor appointment management.
+---
 
-**Tech Stack:** JavaScript
-
-🔗 [View Repository](https://github.com/Nataksha/doctor-appointment)
-
-### 4. KisanEdge
-Agriculture-related web development project.
+### 2. KisanEdge
+Agriculture-focused web development project.
 
 **Tech Stack:** JavaScript
 
-🔗 [View Repository](https://github.com/Nataksha/KisanEdge)
+🔗 [View Repository](YOUR_KISANEDGE_GITHUB_LINK)
+
+---
+
+### 3. AI Career Mentor
+AI-powered career guidance application designed to help users explore career opportunities and receive personalized career suggestions.
+
+**Tech Stack:** MERN Stack, Gemini API
+
+🔗 [View Repository](YOUR_AI_CAREER_MENTOR_GITHUB_LINK)
+
+---
+
+### 4. Doctor Appointment
+Web application related to doctor appointment management.
+
+**Tech Stack:** JavaScript
+
+🔗 [View Repository](YOUR_DOCTOR_APPOINTMENT_GITHUB_LINK)
+
+---
 
 ### 5. Cricket Game
 Interactive cricket-themed frontend application.
 
-**Tech Stack:** HTML, CSS
+**Tech Stack:** HTML, CSS, JavaScript
 
-🔗 [View Repository](https://github.com/Nataksha/cricket-game)
+🔗 [View Repository](YOUR_CRICKET_GAME_GITHUB_LINK)
 
----
+
 
 ## 📊 GitHub Analytics
 
