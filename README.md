@@ -5,13 +5,18 @@
 
 ### Aspiring Full Stack Developer | MERN Stack | Java | Problem Solver
 
-Building real-world applications, exploring new technologies and growing as a software engineer.
+Building real-world applications and continuously growing as a Software Engineer.
+
+<br/>
 
 <a href="https://github.com/Nataksha">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/nataksha-paty-al-09b040316/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://leetcode.com/u/Nataksha/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
 
 </div>
@@ -20,81 +25,98 @@ Building real-world applications, exploring new technologies and growing as a so
 
 ## 👩‍💻 About Me
 
-- 🎓 B.Tech Computer Science Engineering Student (2027 Batch)
+- 🎓 B.Tech Computer Science Engineering Student | 2027 Batch
 - 💻 Aspiring Full Stack Developer
 - 🌱 Currently strengthening JavaScript, React.js and Node.js
-- 🔭 Building full-stack web applications using MERN
+- 🚀 Building full-stack applications using MERN Stack
 - 🧠 Practicing Data Structures and Algorithms using Java
 - ⚙️ Interested in backend development, databases and software engineering
-- 🎯 Focused on writing clean code and building practical solutions
-- 🤝 Open to internship and entry-level software development opportunities
+- 🔍 Exploring software testing, API testing and automation
+- 🎯 Focused on writing clean code and solving real-world problems
+- 🤝 Open to Software Development Internships and Entry-Level Opportunities
 
 ---
 
-## 💻 Tech Stack
+## 🛠️ Technical Skills
 
-**Programming Languages**
+<div align="center">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+### Programming Languages
 
-**Frontend Development**
+<img src="https://skillicons.dev/icons?i=java,js,ts&theme=dark" />
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+### Frontend Development
 
-**Backend Development**
+<img src="https://skillicons.dev/icons?i=html,css,react,redux,bootstrap&theme=dark" />
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=flat-square)
+### Backend Development
 
-**Database**
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+### Database
 
-**Tools & Technologies**
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" />
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker&theme=dark" />
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 1. AI Career Mentor
-An AI-powered application designed to help users explore career paths and receive career guidance.
+AI-powered career guidance application that helps users explore career paths and receive personalized career suggestions.
 
-**Technologies:** MERN Stack, Gemini API
+**Tech Stack:** MERN Stack, Gemini API
+
+🔗 [View Repository](https://github.com/Nataksha/ai-career-mentor)
 
 ### 2. ReactForge
-A React-based project focused on reusable UI components and frontend development.
+React-based project focused on frontend development and reusable UI components.
 
-**Technologies:** React.js, JavaScript
+**Tech Stack:** React.js, JavaScript
+
+🔗 [View Repository](https://github.com/Nataksha/reactForge)
 
 ### 3. Doctor Appointment
-A web application related to doctor appointment management.
+A web development project related to doctor appointment management.
 
-**Technologies:** JavaScript, Web Development
+**Tech Stack:** JavaScript
+
+🔗 [View Repository](https://github.com/Nataksha/doctor-appointment)
 
 ### 4. KisanEdge
-A web development project focused on agriculture-related solutions.
+Agriculture-related web development project.
 
-**Technologies:** JavaScript
+**Tech Stack:** JavaScript
+
+🔗 [View Repository](https://github.com/Nataksha/KisanEdge)
 
 ### 5. Cricket Game
-An interactive cricket-themed frontend project.
+Interactive cricket-themed frontend application.
 
-**Technologies:** HTML, CSS, JavaScript
+**Tech Stack:** HTML, CSS
+
+🔗 [View Repository](https://github.com/Nataksha/cricket-game)
 
 ---
 
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nataksha&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nataksha&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Nataksha&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
@@ -103,12 +125,16 @@ An interactive cricket-themed frontend project.
 <div align="center">
 
 <a href="https://leetcode.com/u/Nataksha/">
-  <img src="https://leetcard.jacoblin.cool/Nataksha?theme=dark&font=Baloo&ext=heatmap" alt="Nataksha's LeetCode Stats" />
+
+<img src="https://leetcard.jacoblin.cool/Nataksha?theme=dark&font=Inter&ext=heatmap&border=0" width="90%" alt="LeetCode Statistics" />
+
 </a>
 
-<br/>
+<br/><br/>
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Nataksha/)
+<a href="https://leetcode.com/u/Nataksha/">
+<img src="https://img.shields.io/badge/Visit_My_LeetCode_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
 
 </div>
 
@@ -118,22 +144,17 @@ An interactive cricket-themed frontend project.
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Nataksha/)
+<a href="https://leetcode.com/u/Nataksha/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
 
-[![GeeksForGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](YOUR_GFG_PROFILE_URL)
+<a href="https://www.geeksforgeeks.org/user/">
+<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
+</a>
 
-</div>
-
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Nataksha&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nataksha&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Nataksha&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/Nataksha">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
@@ -141,28 +162,37 @@ An interactive cricket-themed frontend project.
 
 ## 🎯 Currently Focusing On
 
-- Strengthening JavaScript fundamentals
-- Advanced React.js and TypeScript
-- Node.js and Express.js
-- Database design and SQL
+- Advanced JavaScript and TypeScript
+- React.js and frontend architecture
+- Node.js, Express.js and REST APIs
+- MongoDB and SQL
 - Data Structures and Algorithms in Java
-- Software testing and API testing
-- Building production-ready full-stack applications
+- Software Testing and API Testing
+- Playwright and Jest
+- Docker, CI/CD and deployment
 
 ---
 
 ## 🤝 Let's Connect
 
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/nataksha-paty-al-09b040316/)
-- 💻 GitHub: [@Nataksha](https://github.com/Nataksha)
-- 🧩 LeetCode: [My Profile](https://leetcode.com/u/Nataksha/)
-
----
-
 <div align="center">
 
-### 💡 Always learning. Always building. Always improving.
+<a href="https://github.com/Nataksha">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-⭐ Thanks for visiting my profile!
+<a href="https://www.linkedin.com/in/nataksha-paty-al-09b040316/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://leetcode.com/u/Nataksha/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+<br/><br/>
+
+### 💡 Always Learning | Always Building | Always Improving
+
+⭐ Thanks for visiting my GitHub profile!
 
 </div>
